@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nova-Ask</title>
+<link rel="stylesheet" href="chatboot.css">
+<style>
+  /* Icono flotante de Nova-Ask */
+  #iconoNovaAsk {
+    position: fixed;   /* Siempre visible al hacer scroll */
+    top: 10px;         /* Distancia desde arriba */
+    right: 10px;       /* Distancia desde la derecha */
+    width: 64px;       /* Tamaño del icono */
+    height: 64px;
+    z-index: 1000;     /* Para que esté por encima de otros elementos */
+    cursor: pointer;   /* Para que parezca interactivo */
+    border-radius: 50%; /* Opcional: redondea el icono */
+    box-shadow: 0 2px 6px rgba(0,0,0,0.3); /* Opcional: sombra para destacar */
+  }
+</style>
+</head>
+<body>
+
+<!-- Icono flotante -->
+<img id="iconoNovaAsk" src="Nova.png" alt="Nova-Ask">
+
+<div class="chat-container">
+    <div class="header">
+        <h2>Que le diras a Nova?</h2>
+        <div>
+            <label for="language-select">Idioma:</label>
+            <select id="language-select">
+                <option value="es" selected>Español</option>
+                <option value="en">English</option>
+                <option value="fr">Français</option>
+                <option value="pt">Português</option>
+                <option value="it">Italiano</option>
+                <option value="ru">Русский</option>
+            </select>
+        </div>
+    </div>
+
+    <div id="chat-box" class="chat-box"></div>
+
+    <div class="input-row">
+        <input type="text" id="user-input" placeholder="Escribe tu mensaje...">
+        <button id="send-btn">Enviar</button>
+    </div>
+</div>
+
+<script src="chatboot.js"></script>
+</body>
+</html>
